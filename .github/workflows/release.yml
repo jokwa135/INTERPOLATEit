@@ -84,7 +84,17 @@ jobs:
         with:
           path: release-assets
           merge-multiple: true
+      - name: Flatten release artifacts & generate SHA256SUMS.txt
+        run: |
+          mkdir -p flat
+          find release-assets -type f \( -name '*.exe' -o -name '*.zip' -o -name '*.deb' -o -name '*.AppImage' -o -name '*.dmg' \) -exec mv -f {} flat/ \;
+          cd flat
+          sha256sum * > SHA256SUMS.txt
+          cat SHA256SUMS.txt
       - uses: softprops/action-gh-release@v2
         with:
+          tag_name: ${{ github.event_name == 'workflow_dispatch' && inputs.tag || github.ref_name }}
+          name: INTERPOLATEit ${{ github.event_name == 'workflow_dispatch' && inputs.tag || github.ref_name }}
+          make_latest: true
           generate_release_notes: true
-          files: release-assets/*
+          files: flat/*
