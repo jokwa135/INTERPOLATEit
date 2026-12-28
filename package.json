@@ -1,7 +1,7 @@
 {
   "name": "interpolateit",
   "private": true,
-  "version": "1.0.0",
+  "version": "1.0.1",
   "type": "module",
   "description": "Real-time video frame interpolation and high-FPS batch renderer",
   "author": "jokwa135",

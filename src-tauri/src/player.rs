@@ -249,7 +249,7 @@ impl PlayerController {
         st.media_path = None;
         st.media_title = None;
         st.interpolation_enabled = false;
-        isleit::clear_all_sync();
+        isleit::clear_playback_widget_sync();
         Ok(())
     }
 

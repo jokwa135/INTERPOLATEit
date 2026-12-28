@@ -310,7 +310,7 @@ out_num = max(1, round(src_fps * factor * 1000))
 out_den = 1000
 out_gcd = gcd(out_num, out_den) or 1
 out_num //= out_gcd
-out_den //= out_den
+out_den //= out_gcd
 smooth = core.std.AssumeFPS(smooth, fpsnum=out_num, fpsden=out_den)
 OUTPUT_SCALE = {output_scale}
 if OUTPUT_SCALE > 1:
@@ -378,6 +378,8 @@ mod tests {
         assert!(balanced.contains("PROCESS_HEIGHT = 720"));
         assert!(balanced.contains("Backend.TRT("));
         assert!(balanced.contains("video_player=True"));
+        assert!(balanced.contains("out_den //= out_gcd"));
+        assert!(!balanced.contains("out_den //= out_den"));
 
         p.engine = EngineMode::RifeQuality;
         let quality = generate_vpy_script(&p);

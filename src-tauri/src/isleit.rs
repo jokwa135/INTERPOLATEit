@@ -214,6 +214,12 @@ pub fn shelf_add(paths: Vec<String>) -> Result<(), String> {
     Ok(())
 }
 
+pub fn clear_playback_widget_sync() {
+    if let Some(ep) = load_rpc_endpoint() {
+        let _ = send_rpc_to(&ep, "isleit.removeWidget", json!({ "id": PLUGIN_ID }));
+    }
+}
+
 pub fn clear_all_sync() {
     if let Some(ep) = load_rpc_endpoint() {
         let _ = send_rpc_to(&ep, "isleit.removeWidget", json!({ "id": PLUGIN_ID }));

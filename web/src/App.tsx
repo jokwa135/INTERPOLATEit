@@ -623,7 +623,7 @@ export function App() {
               <div className="export-toolbar">
                 <button type="button" className="btn" onClick={handleAddExportFiles}>
                   <Plus size={15} />
-                  <span>Add Videos</span>
+                  <span>Add</span>
                 </button>
                 <button type="button" className="btn" onClick={handlePickExportDir}>
                   <FolderOpen size={15} />
@@ -646,7 +646,7 @@ export function App() {
                 <select
                   className="select-box"
                   aria-label="Codec"
-                  style={{ minWidth: 120 }}
+                  style={{ minWidth: 104 }}
                   value={exportCodec}
                   onChange={(e) => setExportCodec(e.target.value as ExportCodec)}
                 >
@@ -660,7 +660,7 @@ export function App() {
                 <select
                   className="select-box"
                   aria-label="Container"
-                  style={{ minWidth: 84 }}
+                  style={{ minWidth: 74 }}
                   value={exportContainer}
                   onChange={(e) => setExportContainer(e.target.value as ExportContainer)}
                 >

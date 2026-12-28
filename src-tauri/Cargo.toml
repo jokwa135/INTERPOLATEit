@@ -1,6 +1,6 @@
 [package]
 name = "interpolateit"
-version = "1.0.0"
+version = "1.0.1"
 description = "Real-time video frame interpolation and high-FPS batch renderer"
 authors = ["jokwa135"]
 license = "MIT"
