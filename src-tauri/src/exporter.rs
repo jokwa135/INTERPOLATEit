@@ -446,21 +446,24 @@ mod tests {
 
     #[test]
     fn builds_output_filename_with_target_fps_and_container() {
+        let input = PathBuf::from("clips").join("trailer.mkv");
+        let export_dir = PathBuf::from("exports");
         let out = build_output_path(
-            Path::new(r"D:\Clips\trailer.mkv"),
-            Some(r"D:\Exports"),
+            &input,
+            Some(export_dir.to_str().unwrap()),
             120,
             ExportContainer::Mp4,
         );
-        assert_eq!(out, PathBuf::from(r"D:\Exports\trailer_120fps.mp4"));
+        assert_eq!(out, export_dir.join("trailer_120fps.mp4"));
 
+        let input_mp4 = PathBuf::from("clips").join("trailer.mp4");
         let same_dir = build_output_path(
-            Path::new(r"D:\Clips\trailer.mp4"),
+            &input_mp4,
             None,
             60,
             ExportContainer::Mov,
         );
-        assert_eq!(same_dir, PathBuf::from(r"D:\Clips\trailer_60fps.mov"));
+        assert_eq!(same_dir, PathBuf::from("clips").join("trailer_60fps.mov"));
     }
 
     #[test]
