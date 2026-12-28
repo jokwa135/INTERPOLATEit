@@ -81,8 +81,8 @@ INTERPOLATEit integrates automatically with [ISLEit](https://github.com/jokwa135
 
 Grab the latest release from [GitHub Releases](https://github.com/jokwa135/INTERPOLATEit/releases):
 
-- **Windows Installer (Recommended)**: Run `INTERPOLATEit-Setup-1.0.0-x64.exe` for a per-user install with Start Menu and optional Desktop shortcut.
-- **Windows Portable**: Download `interpolateit-1.0.0-win-x64.zip`, extract, and run `interpolateit.exe`.
+- **Windows Installer (Recommended)**: Run `INTERPOLATEit-Setup-1.0.1-x64.exe` for a per-user install with Start Menu and optional Desktop shortcut.
+- **Windows Portable**: Download `interpolateit-1.0.1-win-x64.zip`, extract, and run `interpolateit.exe`.
 - **macOS**: Download the `.dmg` bundle from Releases.
 - **Linux**: Download the `.deb` or `.AppImage` package from Releases.
 

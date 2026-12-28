@@ -102,7 +102,7 @@ export function App() {
   const forcedTheme = params.get("theme") as ThemeMode | null;
 
   const [tab, setTab] = useState<NavTab>(initialTab);
-  const [version, setVersion] = useState("1.0.0");
+  const [version, setVersion] = useState("1.0.1");
   const [config, setConfig] = useState<AppConfig>(defaultDemoBootstrap.config);
   const [display, setDisplay] = useState<DisplayInfo>(defaultDemoBootstrap.display);
   const [runtime, setRuntime] = useState<RuntimeDiagnostics>(defaultDemoBootstrap.runtime);

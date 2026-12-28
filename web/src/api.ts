@@ -40,7 +40,7 @@ async function invoke<T>(cmd: string, args?: Record<string, unknown>): Promise<T
 }
 
 export const defaultDemoBootstrap: BootstrapPayload = {
-  version: "1.0.0",
+  version: "1.0.1",
   isleitConnected: true,
   display: {
     refreshHz: 144,
