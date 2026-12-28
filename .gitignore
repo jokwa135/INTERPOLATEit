@@ -1,0 +1,25 @@
+# Rust / Tauri build outputs
+target/
+src-tauri/target/
+src-tauri/gen/
+
+# Web / Node
+node_modules/
+web/dist/
+dist/
+
+# Local media, proprietary/large runtime binaries, shaders & logs
+runtime/
+test-media/
+plugin-src/
+shaders/
+generated/
+user-data/
+logs/
+
+# OS & editor junk
+.DS_Store
+Thumbs.db
+*.log
+*.tmp
+*.bak

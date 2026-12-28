@@ -1,0 +1,27 @@
+{
+  "name": "interpolateit",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "description": "Real-time video frame interpolation and high-FPS batch renderer",
+  "author": "jokwa135",
+  "license": "MIT",
+  "scripts": {
+    "dev:web": "vite --config web/vite.config.mjs",
+    "build:web": "tsc --noEmit && vite build --config web/vite.config.mjs",
+    "tauri": "tauri"
+  },
+  "dependencies": {
+    "lucide-react": "^0.468.0",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1"
+  },
+  "devDependencies": {
+    "@tauri-apps/cli": "^2.5.0",
+    "@types/react": "^18.3.12",
+    "@types/react-dom": "^18.3.1",
+    "@vitejs/plugin-react": "^4.3.4",
+    "typescript": "^5.7.2",
+    "vite": "^6.2.0"
+  }
+}
